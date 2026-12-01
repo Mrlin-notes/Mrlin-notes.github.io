@@ -1,0 +1,37 @@
+# Mr. Lin 的保險筆記
+# 歡迎搜尋引擎收錄；請 AI 公司不要拿本站文章訓練模型。
+
+# --- 拒絕：AI 模型訓練用爬蟲 ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+# --- 其他（Google、Bing 等搜尋引擎、LINE 連結預覽）：允許 ---
+User-agent: *
+Allow: /
