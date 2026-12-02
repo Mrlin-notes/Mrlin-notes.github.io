@@ -219,3 +219,62 @@ footer {
   text-align: center; font-size: 13px; color: var(--muted);
   padding: 24px 16px 40px; line-height: 1.7;
 }
+
+/* ---------- 開頭大標語 ---------- */
+.hook {
+  background: var(--green); color: #fff; border-radius: 16px;
+  padding: 18px; margin: 0 0 16px; text-align: center;
+}
+.hook .big { font-size: 22px; font-weight: 700; line-height: 1.5; }
+.hook .small { font-size: 15px; color: var(--green-mid); margin-top: 6px; line-height: 1.6; }
+
+/* ---------- 試算器 ---------- */
+.calc {
+  border: 2px solid var(--green); border-radius: 16px;
+  padding: 16px; margin: 0 0 16px; background: #fff;
+}
+.calc .label { font-weight: 700; color: var(--green); font-size: 16px; margin-bottom: 8px; }
+.calc .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.calc select, .calc button {
+  font: inherit; font-size: 17px; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--card-border); background: var(--cream); color: var(--text);
+}
+.calc button { background: var(--green); color: #fff; border: 0; font-weight: 700; flex: 1; min-width: 120px; }
+.calc .result { margin-top: 12px; border-radius: 12px; padding: 12px 14px; font-size: 16px; line-height: 1.7; display: none; }
+.calc .result.show { display: block; }
+.calc .result.ok { background: var(--green-light); color: var(--green-dark); }
+.calc .result.warn { background: var(--amber-bg); color: var(--amber-text); }
+.calc .result.bad { background: var(--red-bg); color: var(--red-text); }
+.calc .result b { font-size: 18px; }
+
+/* ---------- 紅綠燈三卡 ---------- */
+.lights { display: grid; gap: 10px; margin: 0 0 14px; }
+.light { border-radius: 14px; padding: 14px 16px 14px 56px; position: relative; line-height: 1.6; }
+.light::before {
+  content: ""; position: absolute; left: 16px; top: 16px;
+  width: 26px; height: 26px; border-radius: 50%;
+}
+.light.g { background: var(--green-light); color: var(--green-dark); }
+.light.g::before { background: #1D9E75; }
+.light.y { background: var(--amber-bg); color: var(--amber-text); }
+.light.y::before { background: #EF9F27; }
+.light.r { background: var(--red-bg); color: var(--red-text); }
+.light.r::before { background: #E24B4A; }
+.light .t { font-weight: 700; font-size: 17px; }
+.light .d { font-size: 15px; }
+
+/* ---------- 流程圖 ---------- */
+.flow { margin: 0 0 14px; }
+.flow .step {
+  background: var(--cream); border: 1px solid var(--card-border);
+  border-radius: 12px; padding: 10px 14px; text-align: center; font-size: 15px; line-height: 1.6;
+}
+.flow .step.end { background: var(--red-bg); color: var(--red-text); border-color: #F7C1C1; font-weight: 700; }
+.flow .arrow { text-align: center; color: var(--muted); font-size: 18px; line-height: 1.4; }
+
+/* ---------- 分享按鈕 ---------- */
+.share {
+  display: block; text-align: center; margin: 14px 0;
+  border: 2px solid #06C755; color: #06C755; border-radius: 999px;
+  padding: 10px; font-weight: 700; font-size: 16px;
+}
